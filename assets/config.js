@@ -1,30 +1,30 @@
 
 /* ==============================================
-   MAHARANI BAGH — BRAND & BUSINESS INFORMATION
+   AURELIA BOUTIQUE — BRAND & BUSINESS INFORMATION
 ============================================== */
 
-window.MAHARANI_CONFIG = {
+window.STORE_CONFIG = {
 
     // BRAND
-    boutiqueName: "Maharani Bagh",
+    boutiqueName: "Aurelia Boutique",
 
-    city: "Bathinda, Punjab, India",
+    city: "New Delhi, India",
 
     // CONTACT
-    phoneDisplay: "+91 96960 00610",
+    phoneDisplay: "+91 00000 00000",
 
-    whatsappNumber: "919696000610",
+    whatsappNumber: "910000000000",
 
     // ADDRESS
-    address: "SCO 46-47, PUDA Market, 100 Ft. Road, Bathinda, Punjab, India",
+    address: "123 Sample Street, New Delhi, India",
 
     // BUSINESS HOURS
     hours: "Please call to confirm current timings",
 
     // GOOGLE MAPS
-    mapSearch: "SCO 46-47, PUDA Market, 100 Ft. Road, Bathinda, Punjab, India",
+    mapSearch: "123 Sample Street, New Delhi, India",
 
     // INSTAGRAM
-    instagram: "https://www.instagram.com/maharanibaghbathinda/"
+    instagram: "https://www.instagram.com/"
 
 };

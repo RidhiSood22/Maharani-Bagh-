@@ -1,12 +1,12 @@
 
 // ==================================================
-// MAHARANI BAGH — EDITORIAL WEBSITE FUNCTIONALITY
+// AURELIA BOUTIQUE — EDITORIAL WEBSITE FUNCTIONALITY
 // ==================================================
 
 
 // 01 — LOAD BUSINESS CONFIGURATION
 
-const config = window.MAHARANI_CONFIG;
+const config = window.STORE_CONFIG;
 
 
 // ==================================================
@@ -680,6 +680,6 @@ document.getElementById("year").textContent =
 // ==================================================
 
 console.log(
-    "Maharani Bagh — Luxury Editorial Website Loaded Successfully"
+    "Aurelia Boutique — Luxury Editorial Website Loaded Successfully"
 );
 
